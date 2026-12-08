@@ -1,3 +1,4 @@
+
 {
   "name": "body-reset",
   "version": "1.2.0",
@@ -48,7 +49,6 @@
       "createDesktopShortcut": true,
       "createStartMenuShortcut": true,
       "deleteAppDataOnUninstall": false
-    },
-    "artifactName": "BODY-RESET-${version}-${target}.${ext}"
+    }
   }
 }
